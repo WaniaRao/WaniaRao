@@ -16,7 +16,7 @@
 
 ## 👩‍💻 About Me
 
-- 🌐 Learning Modern Web Development
+- 🌐 Built with love using HTML, CSS and JavaScript
 - 💻 Currently working with HTML, CSS & JavaScript
 - 🎨 Interested in modern and responsive web design
 - 🚀 Building projects to strengthen my development skills
